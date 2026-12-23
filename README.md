@@ -16,6 +16,7 @@ addon | version | maintainers | summary
 [base_partner_sequence_contact](base_partner_sequence_contact/) | 17.0.1.0.1 |  | Give unique partner sequence numbers for all partner types
 [partner_anonymization](partner_anonymization/) | 17.0.1.1.2 |  | Allows anonymization partners
 [partner_auditlog_rules](partner_auditlog_rules/) | 17.0.1.1.0 |  | Adds audit log rules for res partner
+[partner_clause](partner_clause/) | 17.0.1.0.0 |  | Partner clause records
 [partner_country_fiscal_position](partner_country_fiscal_position/) | 17.0.1.0.0 |  | Automatically selects Partner's Fiscal Position based on its country
 [partner_default_delivery_address](partner_default_delivery_address/) | 17.0.1.0.1 |  | Allows defining a default delivery address for partners
 [partner_default_invoice_address](partner_default_invoice_address/) | 17.0.1.0.1 |  | Allows defining a default invoice address for partners
@@ -31,6 +32,7 @@ addon | version | maintainers | summary
 [partner_internal_reference_is_customer_number](partner_internal_reference_is_customer_number/) | 17.0.1.0.0 |  | Use Internal reference as Customer number
 [partner_linkedin](partner_linkedin/) | 17.0.1.0.0 |  | Adds a LinkedIn URL field to partners
 [partner_map_view](partner_map_view/) | 17.0.1.0.0 |  | Add map view for partners
+[partner_membership_data_card](partner_membership_data_card/) | 17.0.1.0.2 |  | Membership data card printing for contacts
 [partner_organization_primary_contact](partner_organization_primary_contact/) | 17.0.1.0.0 |  | Adds simple 'Primary Contact' checkbox to contacts
 [partner_portal_wizard_mass_grant_access](partner_portal_wizard_mass_grant_access/) | 17.0.1.0.0 |  | Grant portal access to all selected contacts with one click
 [partner_prh_avoindata](partner_prh_avoindata/) | 17.0.1.0.2 |  | Fetch partner information from PRH
