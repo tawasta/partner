@@ -16,6 +16,7 @@ addon | version | maintainers | summary
 [base_partner_sequence_contact](base_partner_sequence_contact/) | 17.0.1.0.1 |  | Give unique partner sequence numbers for all partner types
 [partner_anonymization](partner_anonymization/) | 17.0.1.1.2 |  | Allows anonymization partners
 [partner_auditlog_rules](partner_auditlog_rules/) | 17.0.1.1.0 |  | Adds audit log rules for res partner
+[partner_clause](partner_clause/) | 17.0.1.0.0 |  | Partner clause records
 [partner_country_fiscal_position](partner_country_fiscal_position/) | 17.0.1.0.0 |  | Automatically selects Partner's Fiscal Position based on its country
 [partner_default_delivery_address](partner_default_delivery_address/) | 17.0.1.0.1 |  | Allows defining a default delivery address for partners
 [partner_default_invoice_address](partner_default_invoice_address/) | 17.0.1.0.1 |  | Allows defining a default invoice address for partners
@@ -33,6 +34,7 @@ addon | version | maintainers | summary
 [partner_map_view](partner_map_view/) | 17.0.1.0.0 |  | Add map view for partners
 [partner_membership_data_card](partner_membership_data_card/) | 17.0.1.0.2 |  | Membership data card printing for contacts
 [partner_organization_primary_contact](partner_organization_primary_contact/) | 17.0.1.0.0 |  | Adds simple 'Primary Contact' checkbox to contacts
+[partner_portal_wizard_mass_grant_access](partner_portal_wizard_mass_grant_access/) | 17.0.1.0.0 |  | Grant portal access to all selected contacts with one click
 [partner_prh_avoindata](partner_prh_avoindata/) | 17.0.1.0.2 |  | Fetch partner information from PRH
 [partner_privacy_consent](partner_privacy_consent/) | 17.0.1.1.1 |  | Adds privacy consent helpers for partner
 [partner_reference_improved_view](partner_reference_improved_view/) | 17.0.1.0.0 |  | Show Reference in tree and form views more clearly
@@ -47,7 +49,7 @@ addon | version | maintainers | summary
 [res_partner_company_registry_required_for_companies](res_partner_company_registry_required_for_companies/) | 17.0.1.0.0 |  | If partner is a company, the company ID field must be filled in
 [res_partner_domicile](res_partner_domicile/) | 17.0.1.0.0 |  | Adds domicile field for partner
 [res_partner_economic_development_centre](res_partner_economic_development_centre/) | 17.0.1.0.0 |  | Adds option to create economic development centres and links them to partners based on partner zip codes
-[res_partner_education_level](res_partner_education_level/) | 17.0.1.0.0 |  | Create Education levels for partners
+[res_partner_education_level](res_partner_education_level/) | 17.0.1.0.1 |  | Create Education levels for partners
 [res_partner_employer](res_partner_employer/) | 17.0.1.0.0 |  | Adds Employer char-type field to partners
 [res_partner_eori](res_partner_eori/) | 17.0.1.0.0 |  | Adds field for EORI number to res.partner and res.company
 [res_partner_firstname2](res_partner_firstname2/) | 17.0.1.0.0 |  | Adds a new field to define the second name for partners

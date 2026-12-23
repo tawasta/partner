@@ -1,0 +1,93 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* partner_portal_wizard_mass_grant_access
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-30 00:00+0000\n"
+"PO-Revision-Date: 2026-11-30 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: partner_portal_wizard_mass_grant_access
+#: model:ir.model,name:partner_portal_wizard_mass_grant_access.model_res_partner
+msgid "Contact"
+msgstr "Kontakti"
+
+#. module: partner_portal_wizard_mass_grant_access
+#. odoo-python
+#: code:addons/partner_portal_wizard_mass_grant_access/wizards/portal_wizard.py:0
+#, python-format
+msgid ""
+"Contacts queued for portal access: %(count)s. Each of them receives an "
+"invitation email."
+msgstr ""
+"Portaalipääsyä varten jonoon lisätyt kontaktit: %(count)s. Jokainen heistä "
+"saa kutsusähköpostin."
+
+#. module: partner_portal_wizard_mass_grant_access
+#: model_terms:ir.ui.view,arch_db:partner_portal_wizard_mass_grant_access.portal_wizard_view_form
+msgid "Grant Access to All"
+msgstr "Anna pääsy kaikille"
+
+#. module: partner_portal_wizard_mass_grant_access
+#: model:ir.model,name:partner_portal_wizard_mass_grant_access.model_portal_wizard
+msgid "Grant Portal Access"
+msgstr "Anna pääsy portaaliin"
+
+#. module: partner_portal_wizard_mass_grant_access
+#: model_terms:ir.ui.view,arch_db:partner_portal_wizard_mass_grant_access.portal_wizard_view_form
+msgid ""
+"Grant portal access to every listed contact that has a valid email address "
+"and no access yet? Each of them receives an invitation email."
+msgstr ""
+"Annetaanko pääsy portaaliin jokaiselle listan kontaktille, jolla on kelvollinen "
+"sähköpostiosoite eikä vielä pääsyä? Jokainen heistä saa kutsusähköpostin."
+
+#. module: partner_portal_wizard_mass_grant_access
+#. odoo-python
+#: code:addons/partner_portal_wizard_mass_grant_access/wizards/portal_wizard.py:0
+#, python-format
+msgid "Grant portal access: %(contact)s"
+msgstr "Anna pääsy portaaliin: %(contact)s"
+
+#. module: partner_portal_wizard_mass_grant_access
+#. odoo-python
+#: code:addons/partner_portal_wizard_mass_grant_access/wizards/portal_wizard.py:0
+#, python-format
+msgid ""
+"None of the listed contacts can be granted portal access. They already have "
+"access, or their email address is invalid or used by another user."
+msgstr ""
+"Yhdellekään listan kontaktille ei voi antaa pääsyä portaaliin. Heillä on jo "
+"pääsy, tai heidän sähköpostiosoitteensa on virheellinen tai toisen käyttäjän "
+"käytössä."
+
+#. module: partner_portal_wizard_mass_grant_access
+#. odoo-python
+#: code:addons/partner_portal_wizard_mass_grant_access/models/queue_job.py:0
+#, python-format
+msgid "Portal access could not be granted to %(contact)s: %(reason)s"
+msgstr "Pääsyä portaaliin ei voitu antaa kontaktille %(contact)s: %(reason)s"
+
+#. module: partner_portal_wizard_mass_grant_access
+#: model:ir.model,name:partner_portal_wizard_mass_grant_access.model_queue_job
+msgid "Queue Job"
+msgstr "Jonotyö"
+
+#. module: partner_portal_wizard_mass_grant_access
+#. odoo-python
+#: code:addons/partner_portal_wizard_mass_grant_access/wizards/portal_wizard.py:0
+#, python-format
+msgid ""
+"These contacts have the same email address: %(contacts)s. Give each contact "
+"its own email address before granting access."
+msgstr ""
+"Näillä kontakteilla on sama sähköpostiosoite: %(contacts)s. Anna jokaiselle "
+"kontaktille oma sähköpostiosoite ennen pääsyn antamista."
