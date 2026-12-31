@@ -244,7 +244,7 @@
                                             <td
                                                 style="border: 1px solid; text-align:left;"
                                             >
-                                                <span t-field="activity.year" />
+                                                <span t-esc="activity.year" />
                                             </td>
                                             <td
                                                 style="border: 1px solid; text-align:left;"
@@ -310,7 +310,7 @@
                                             <td
                                                 style="border: 1px solid; text-align:left;"
                                             >
-                                                <span t-field="activity.year" />
+                                                <span t-esc="activity.year" />
                                             </td>
                                             <td
                                                 style="border: 1px solid; text-align:left;"
@@ -380,7 +380,7 @@
                                             <td
                                                 style="border: 1px solid; text-align:left;"
                                             >
-                                                <span t-field="activity.year" />
+                                                <span t-esc="activity.year" />
                                             </td>
                                             <td
                                                 style="border: 1px solid; text-align:left;"
@@ -412,7 +412,7 @@
                                             <td
                                                 style="border: 1px solid; text-align:left;"
                                             >
-                                                <span t-field="activity.year" />
+                                                <span t-esc="activity.year" />
                                             </td>
                                             <td
                                                 style="border: 1px solid; text-align:left;"
@@ -470,7 +470,7 @@
                                             <td
                                                 style="border: 1px solid; text-align:left;"
                                             >
-                                                <span t-field="trainer.year" />
+                                                <span t-esc="trainer.year" />
                                             </td>
                                             <td
                                                 style="border: 1px solid; text-align:left;"
@@ -513,7 +513,7 @@
                                             <td
                                                 style="border: 1px solid; text-align:left;"
                                             >
-                                                <span t-field="activity.year" />
+                                                <span t-esc="activity.year" />
                                             </td>
                                             <td
                                                 style="border: 1px solid; text-align:left;"
@@ -553,7 +553,7 @@
                                             <td
                                                 style="border: 1px solid; text-align:left;"
                                             >
-                                                <span t-field="award.year" />
+                                                <span t-esc="award.year" />
                                             </td>
                                             <td
                                                 style="border: 1px solid; text-align:left;"
@@ -593,7 +593,7 @@
                                             <td
                                                 style="border: 1px solid; text-align:left;"
                                             >
-                                                <span t-field="project.year" />
+                                                <span t-esc="project.year" />
                                             </td>
                                             <td
                                                 style="border: 1px solid; text-align:left;"
